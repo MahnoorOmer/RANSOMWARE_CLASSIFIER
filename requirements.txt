@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+imbalanced-learn
+matplotlib
+joblib
+shap
+lightgbm
+xgboost
+randomforestclassifier
+linearregression
+streamlit
+colorama
